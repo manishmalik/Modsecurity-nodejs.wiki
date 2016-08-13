@@ -31,7 +31,7 @@ __Components__
 * [[Apache Connector | https://github.com/SpiderLabs/ModSecurity-apache]]
 * [[Pcap Connector | https://github.com/SpiderLabs/ModSecurity-pcap]]
 * [[Python Bindings | https://github.com/SpiderLabs/ModSecurity-Python-bindings]]
-
+* [[Snort Connector | https://github.com/akoul/Modsecurity-Snort]]
 
 
 
